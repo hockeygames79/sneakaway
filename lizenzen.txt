@@ -2,7 +2,8 @@ SneakAway – Lizenzen fremder Programmteile
 ==========================================
 
 Das Spiel benutzt das folgende freie Programm. Seine Lizenz verlangt,
-dass dieser Text mit dem Spiel weitergegeben wird.
+dass dieser Text mit dem Spiel weitergegeben wird. Ganz unten stehen die
+freien Bilder (CC0), die als Texturen benutzt werden.
 
 ----------------------------------------------------------------------
 three.js 0.187.0 – https://threejs.org
@@ -28,3 +29,22 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+
+----------------------------------------------------------------------
+Texturen (Ordner texturen/) – Poly Haven, https://polyhaven.com
+----------------------------------------------------------------------
+Alle Bilder stehen unter CC0 1.0 (gemeinfrei):
+https://creativecommons.org/publicdomain/zero/1.0/
+Heruntergeladen am 14.12.2026 als 1k-JPG, verkleinert und neu gespeichert.
+Zu jedem Bild gibt es eine Normal-Map (_normal) desselben Materials,
+wo im Ordner vorhanden.
+
+dielen.jpg      wood_floor               von Dimitrios Savva    https://polyhaven.com/a/wood_floor
+putz.jpg        painted_plaster_wall     von Amal Kumar         https://polyhaven.com/a/painted_plaster_wall
+fliesen.jpg     floor_tiles_08           von Rob Tuytel         https://polyhaven.com/a/floor_tiles_08
+eiche.jpg       oak_veneer_01            von Jenelle van Heerden https://polyhaven.com/a/oak_veneer_01
+stoff.jpg       cotton_jersey            von colormass, Rico Cilliers https://polyhaven.com/a/cotton_jersey
+rasen.jpg       leafy_grass              von Charlotte Baglioni https://polyhaven.com/a/leafy_grass
+dachziegel.jpg  roof_tiles_14            von Rob Tuytel         https://polyhaven.com/a/roof_tiles_14
+terrasse.jpg    large_square_pattern_01  von Rob Tuytel         https://polyhaven.com/a/large_square_pattern_01
